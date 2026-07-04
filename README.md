@@ -113,6 +113,8 @@ SpendDNA/
 
 🧠 Spending Archetype
 
+## THIS IS MY OWN TRANSACTION HISTORY SPEND_DNA
+
 <img width="622" height="457" alt="Screenshot 2026-07-04 211410" src="https://github.com/user-attachments/assets/951cc7ca-c5ee-4afd-a842-747848014ed9" />
 
 
